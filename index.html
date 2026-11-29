@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#07111f"><link rel="manifest" href="manifest.json">
+<title>AII — Ascension</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="brand">AII <span>ASCENSION</span></div><p>Préparation du monde…</p></div>
+<main id="game">
+<header class="topbar"><div class="brand">AII <small>ASCENSION</small></div><div class="stats"><span>◈ <b id="coins">250</b></span><span>✧ <b id="gems">12</b></span></div><button id="pauseBtn">Ⅱ</button></header>
+<section class="hud"><div class="player"><b>ÉVEILLEUR · NIVEAU 1</b><div class="bar"><i id="hpBar"></i></div><small>PV <span id="hp">100</span>/100</small><div class="bar energy"><i id="energyBar"></i></div><small>ÉNERGIE <span id="energy">100</span>/100</small></div>
+<div class="quest"><b>QUÊTE QUOTIDIENNE</b><p>Dissiper 3 créatures</p><small id="questProgress">Progression : 0 / 3</small></div></section>
+<div id="scene"></div><div id="combo"></div><div id="targetReticle">◎</div>
+<button id="portalUse" aria-label="Traverser le portail">TRAVERSER LE PORTAIL</button>
+<div id="portalTransition"><div class="portalTransitionCore"></div><b id="portalTransitionLabel">OUVERTURE DE LA DIMENSION</b><small>CONNEXION DES DEUX MONDES</small></div>
+<div class="bottomHud"><div class="hint" id="hint">Explore l'île et approche-toi des créatures.</div><div class="actions"><button id="attack">PULSATION</button><button id="skill">ÉCLAT</button><button id="jump">SAUT</button></div></div>
+<div id="stick"><div id="knob"></div></div>
+<nav class="dock"><button data-panel="inventory">SAC</button><button data-panel="map">CARTE</button><button data-panel="content">CONTENU</button></nav>
+<section class="panel hidden" id="panel"><div class="panelHead"><b id="panelTitle">CONTENU</b><button id="closePanel">✕</button></div><div id="panelBody"></div></section>
+<div id="toast"></div>
+</main>
+<script type="module" src="game.js"></script>
+</body></html>
